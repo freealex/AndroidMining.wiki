@@ -18,7 +18,7 @@ Welcome to the AndroidMining wiki!
 - OR make -j2 
 
 - Donations welcome! 
-** XMR:** 45bJkL5UQgDUcQGkDjCHFHioMwDnM3J5KRDYSErQP1NpeYCvadP4CVabWdYUQzZkBaJAqG1bcuDAh3pVC49TSHJQ8HdGzVL
-**BTC:** 3CKS6bpExsGxSmcJDYSeTL8zNYdZnh6u7Z
-**ETH:** 0x46669245653c609BE6dbfCc900cfF2669c3157D7
-**BCH:** qrqmkmjz09hq9vpl2yhxqdqx03z70730tcl3kn76c4
+-** XMR:** 45bJkL5UQgDUcQGkDjCHFHioMwDnM3J5KRDYSErQP1NpeYCvadP4CVabWdYUQzZkBaJAqG1bcuDAh3pVC49TSHJQ8HdGzVL
+-**BTC:** 3CKS6bpExsGxSmcJDYSeTL8zNYdZnh6u7Z
+-**ETH:** 0x46669245653c609BE6dbfCc900cfF2669c3157D7
+-**BCH:** qrqmkmjz09hq9vpl2yhxqdqx03z70730tcl3kn76c4
